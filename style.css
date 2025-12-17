@@ -1,0 +1,71 @@
+::-webkit-scrollbar{
+    width: 7px;
+
+    color: #1E293B;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #1E293B;
+    border-radius: 500px;
+}
+::-webkit-scrollbar-thumb:active{
+    background-color: #7B82FE;
+}
+
+body,h2,h3,h4,h5,h6,p,label{
+    cursor: url('imags/mouse1.png'),text;
+}
+button,a{
+    cursor: url(imags/mouse3.png),pointer;
+}
+input{
+    cursor: url(imags/mouse2.png),text;
+}
+::selection{
+    background-color: #7B82FE;
+    color: white;
+    visibility: hidden;
+}
+
+  .animate-slide-down {
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    0% {
+      opacity: 0;
+      transform: scaleY(0.9) translateY(-10px);
+    }
+    100% {
+      opacity: 1;
+      transform: scaleY(1) translateY(0);
+    }
+  }
+.popup-show {
+    animation: slideFade 0.4s ease-out forwards;
+  }
+
+  @keyframes slideFade {
+    from {
+      opacity: 0;
+      transform: translateY(20px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  @keyframes fadeSlideZoom {
+    0% {
+      opacity: 0;
+      transform: translateY(30px) scale(0.95);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0px) scale(1);
+    }
+  }
+
+.scrolls{
+  scrollbar-width: none;
+  scrollbar-color: none;
+}

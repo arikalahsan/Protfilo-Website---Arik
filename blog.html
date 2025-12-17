@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arik Al Ahsan -Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+    <link
+      rel="shortcut icon"
+      href="imags/icons8-a-48.png"
+      type="image/x-icon"
+    />
+    <!-- Taliwind Css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awsome cdn -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0A0A13] text-white font-[Sora] box-border">
+    <header class="fixed w-full backdrop-blur-md z-50 py-2 font-[DM_Sans]">
+      <div
+        class="flex justify-between items-center py-4 sm:w-[80%] w-[90%] mx-auto"
+      >
+        <!-- Logo -->
+        <div class="text-[#F8FAFC] text-lg font-bold">arik</div>
+
+        <!-- Desktop Navbar -->
+        <nav class="hidden sm:flex">
+          <ul class="flex gap-6 items-center" id="nav-desktop">
+            <li>
+              <a
+                href="index.html"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >about</a
+              >
+            </li>
+            <li>
+              <a
+                href="#skils"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >skils</a
+              >
+            </li>
+            <li>
+              <a
+                href="#eduction"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >eduction</a
+              >
+            </li>
+            <li>
+              <a
+                href="#projects"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >projects</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="text-[#94A3B8] text-sm hover:text-white duration-200"
+                >contact</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-[#F8FAFC] text-sm border border-[#F8FAFC] rounded-md py-1 px-3 hover:bg-[#F8FAFC] hover:text-[#0f172a] duration-200"
+                >Resume</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Menu Icon -->
+        <div class="sm:hidden">
+          <i
+            class="fa-solid fa-bars text-[#94A3B8] text-xl cursor-pointer"
+            id="icon"
+          ></i>
+        </div>
+      </div>
+
+      <!-- Mobile Navbar (toggle with JS) -->
+      <!-- Mobile Navbar (Initially Hidden with animation classes) -->
+      <nav
+        id="nav-mobile"
+        class="sm:hidden w-full hidden flex flex-col rounded-md gap-4 px-6 py-6 bg-[#0f172a] animate__animated"
+      >
+        <a
+          href="#hero-area"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >home</a
+        >
+        <a
+          href="#about"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >about</a
+        >
+        <a
+          href="#skils"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >skils</a
+        >
+        <a
+          href="#eduction"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >eduction</a
+        >
+        <a
+          href="#projects"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >projects</a
+        >
+        <a
+          href="#contact"
+          class="text-[#94A3B8] text-sm hover:text-white duration-200"
+          >contact</a
+        >
+        <a
+          href="#"
+          class="text-[#F8FAFC] text-sm border border-[#F8FAFC] rounded-md py-1 px-3 w-fit hover:bg-[#F8FAFC] hover:text-[#0f172a] duration-200"
+          >Resume</a
+        >
+      </nav>
+    </header>
+
+    <div class="pt-24 mx-auto w-[80%]">
+      <h2
+        class="text-center font-semibold text-[60px] bg-linear-to-r from-[#7b82fe] to-[#7db4fe] text-transparent bg-clip-text"
+      >
+        Blog Details
+      </h2>
+      <p
+        class="text-center text-lg mt-5 flex gap-3 justify-center text-[#94A3B8]"
+      >
+        <span>Home</span> <span><i class="fa-solid fa-arrow-right"></i></span>
+        <span>Blog Details</span>
+      </p>
+    </div>
+
+    <section class="flex w-[80%] gap-12 mx-auto mt-14">
+      <section class="w-[70%]  rounded-lg p-6">
+        <div class="relative">
+            <img src="imags/blog-4.jpg" class="rounded-lg " alt="">
+            <span class="inline-block absolute top-4 right-4 bg-[#7D4AE6] px-5 text-[13px] py-2 rounded-full">TUTORIAL</span>
+        </div>
+        <div class="mt-10">
+            <h2 class="text-[30px] font-bold ">The Role of Technology in Modern Logistics Management</h2>
+            <p class="text-[#ddd]  mt-5">Welcome to our blog, where we celebrate our achievement as an AWS SaaS Competency Partner and share insights on how we accomplished this significant milestone.</p>
+
+            <p class="text-[#ddd]  mt-6">As businesses unlock growth opportunities in the digital age, harnessing the power of cloud computing has become essential. Amazon Web Services (AWS) offers the AWS SaaS Competency Partner program, recognizing companies with exceptional expertise in delivering Software-as-a-Service solutions on the AWS platform.</p>
+
+            <p class="text-[#ddd] mt-6">In this blog, we will delve into the strategies, best practices, and key factors that accelerated our business growth and earned us the prestigious AWS SaaS Competency Partner status.</p>
+        </div>
+
+        <div class="bg-[#140C1C] mt-16 rounded-lg p-8">
+            <i class="fa-solid fa-quote-right text-[45px] mb-3 text-[#ddd]"></i><br>
+            <p class="text-[#ddd]">“Welcome to our blog, where we celebrate our achievement as an AWS SaaS Competency Partner and share insights on how we accomplished this significant milestone. As businesses unlock growth opportunities in the digital age, harnessing the power of cloud computing has become essential. Amazon Web Services (AWS) offers the AWS SaaS Competency.”</p>
+            <cite class="text-[20px] mt-3 inline-flex items-center gap-3 relative left-8 "><span class="w-10 inline-block h-[2px] bg-[#8750f7] rounded-full"></span>Arik Al Ahsan</cite>
+        </div>
+                <div class="mt-20">
+          <div>
+            <h2 class="text-[30px] font-semibold">Leave a Reply</h2>
+            <span class="inline-block w-16 h-[2px] relative -top-2  bg-[#8750F7]"></span>
+            <p class="text-[#ddd] mt-2">Your email address will not be published. Required fields are marked *</p>
+          </div>
+          <div>
+            <div class="mt-10  flex gap-5">
+              <input type="text" placeholder="Enter Name" class="bg-[#140C1C] focus:outline-[#8750F7] focus:outline   border border-[#22272c] py-3 px-4 w-[40%] rounded-lg">
+              <input type="email" placeholder="Enter Email" class="bg-[#140C1C] border focus:outline-[#8750F7] focus:outline border-[#22272c] py-3 px-4 w-[40%] rounded-lg">
+            </div>
+            <div class=" my-6">
+              <input placeholder="Enter Website" class="bg-[#140C1C] focus:outline-[#8750F7] focus:outline rounded-lg py-3 w-[82%] px-4 border border-[#22272c]"><br>
+              <textarea name="" id="" placeholder="Enter Your Comments" class="bg-[#140C1C] focus:outline-[#8750F7] focus:outline rounded-lg py-3 w-[82%] px-4 border border-[#22272c] inline-block mt-6 resize-none h-52"></textarea>
+            </div>
+            <div>
+              <div class="flex gap-2 items-center">
+                <input type="checkbox" name="" id="" class="inline-block">
+                <p class="text-[#ddd]">Save my name, email, and website in this browser for the next time I comment.</p>
+              </div>
+              <button type="button" class="py-4 px-7 bg-linear-to-r from-[#7544D7] from-55% via-[#2a1454] via-51% to-[#7544D7] to-20% font-semibold inline-block rounded-full mt-10">Post Comment</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+
+
+
+
+
+
+
+
+
+      <aside class="sm:w-[30%] w-[100%] hidden sm:block">
+        <div class="bg-[#111222] rounded-lg p-6">
+          <input
+            type="text"
+            class="py-4 px-3 w-full bg-black border border-[#1e293b] rounded-lg"
+            placeholder="Search..."
+          />
+        </div>
+        <div class="bg-[#111222] rounded-lg p-6 mt-10">
+          <h2 class="uppercase text-[#94A3B8] text-xl mb-4 font-semibold">
+            Categories
+          </h2>
+          <div class="flex justify-between mt-4 mb-[14px]">
+            <div><a href="" class="hover:underline text-[#dddddd] font-medium">Business</a></div>
+            <div class="text-[#8750f7]">(4)</div>
+          </div>
+          <div class="flex justify-between mb-[14px]">
+            <div><a href="" class="hover:underline text-[#dddddd] font-medium">Analysis</a></div>
+            <div class="text-[#8750f7]">(0)</div>
+          </div>
+          <div class="flex justify-between mb-[14px]">
+            <div><a href="" class="hover:underline text-[#dddddd] font-medium">Technology</a></div>
+            <div class="text-[#8750f7]">(10)</div>
+          </div>
+          <div class="flex justify-between">
+            <div><a href="" class="hover:underline text-[#dddddd] font-medium mb-[14px]">Ark News</a></div>
+            <div class="text-[#8750f7]">(4)</div>
+          </div>
+        </div>
+        <div class="bg-[#111222] rounded-lg p-6 mt-8 mb-5">
+          <h2 class="uppercase text-[#94A3B8] text-xl mb-4 font-semibold">
+            Recent post
+          </h2>
+          <div class="mt-6">
+            <div class="flex gap-5">
+              <div>
+                <img
+                  src="imags/post-thumb-1.jpg"
+                  class="rounded-md hover:scale-105 duration-100 transition-all"
+                  width="88"
+                  alt=""
+                />
+              </div>
+              <div>
+                <span class="mr-3">
+                  <i class="fa-solid fa-calendar-days mr-2 text-[#8750f7]"></i>
+                  Jan 2024
+                </span>
+                <span>
+                  <i class="fa-solid fa-comments mr-2 mb-2 text-[#8750f7]"></i>
+                  (3)</span
+                >
+                <p
+                  class="hover:text-[#8750f7] mt-1 transition-all duration-100"
+                >
+                  Definition and Principles of JIT Logistics
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-5 mt-5">
+              <div>
+                <img
+                  src="imags/post-thumb-2.jpg"
+                  class="rounded-md hover:scale-105 duration-100 transition-all"
+                  width="100"
+                  alt=""
+                />
+              </div>
+              <div>
+                <span class="mr-3">
+                  <i class="fa-solid fa-calendar-days mr-2 text-[#8750f7]"></i>
+                  Jan 2025
+                </span>
+                <span>
+                  <i class="fa-solid fa-comments mr-2 mb-2 text-[#8750f7]"></i>
+                  (7)</span
+                >
+                <p
+                  class="hover:text-[#8750f7] mt-1 transition-all duration-100"
+                >
+                  Real-world Examples of Successful JIT Logistics
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-5 mt-5">
+              <div>
+                <img
+                  src="imags/post-thumb-3.jpg"
+                  class="rounded-md hover:scale-105 duration-100 transition-all"
+                  width="100"
+                  alt=""
+                />
+              </div>
+              <div>
+                <span class="mr-3">
+                  <i class="fa-solid fa-calendar-days mr-2 text-[#8750f7]"></i>
+                  Jan 2023
+                </span>
+                <span>
+                  <i class="fa-solid fa-comments mr-2 mb-2 text-[#8750f7]"></i>
+                  (5)</span
+                >
+                <p
+                  class="hover:text-[#8750f7] mt-1 transition-all duration-100"
+                >
+                  Real-world Examples of Successful JIT Logistics
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[#111222] rounded-lg p-6 mb-6 mt-10">
+          <h2 class="uppercase text-[#94A3B8] text-xl mb-4 font-medium">
+            Popular tag
+          </h2>
+          <div class="flex gap-3 flex-wrap mt-5">
+            <span
+              class="py-[10px] px-6 border border-[#ddd] transition-all duration-100 hover:bg-[#8750F7] font-medium rounded-full"
+              >Business</span
+            >
+            <span
+              class="py-[10px] px-6 border border-[#ddd] hover:bg-[#8750F7] transition-all duration-100 font-medium rounded-full"
+              >Analysis</span
+            >
+            <span
+              class="py-[10px] px-6 border border-[#ddd] hover:bg-[#8750F7] transition-all duration-100 font-medium rounded-full"
+              >Technology</span
+            >
+            <span
+              class="py-[10px] px-6 border border-[#ddd] hover:bg-[#8750F7] transition-all duration-100 font-medium rounded-full"
+              >Finance</span
+            >
+            <span
+              class="py-[10px] px-6 border border-[#ddd] hover:bg-[#8750F7] transition-all duration-100 font-medium rounded-full"
+              >Design</span
+            >
+          </div>
+        </div>
+      </aside>
+    </section>
+    
+
+    <footer class="w-[80%] mx-auto">
+      <p class="text-center my-5">© 2025 Arik Al Ahsan </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
